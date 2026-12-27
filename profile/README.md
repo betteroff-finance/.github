@@ -27,4 +27,4 @@ Report a vulnerability through the `SECURITY.md` in the affected repository, not
 
 [betteroff.finance](https://betteroff.finance) · [X](https://x.com/betteroff_app) · [LinkedIn](https://www.linkedin.com/company/betteroff.finance) · [Instagram](https://www.instagram.com/betteroff.finance) · [Facebook](https://www.facebook.com/BetterOffFinance) · hello@betteroff.finance
 
-BetterOff is operated by FinSync LLC, operating as Raintree Technology.
+BetterOff is operated by FinSync LLC.

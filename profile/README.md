@@ -1,8 +1,8 @@
 # BetterOff
 
-**Keep more of your money. AI that does the books and taxes for small businesses and their owners.**
+**Big companies have a finance team. Now you do.**
 
-BetterOff is a team of AI agents that runs the money for your business, your household, or both. They keep the books, set aside what you owe the IRS every week, price each tax move, watch license and filing deadlines, check supplier bills, prepare 1099s, and draft the return. Every change waits for your yes, in the app or by text.
+BetterOff is a team of AI agents that runs the money for your business, your household, or both. They keep the books, work out what to set aside for the IRS every week, price each tax move, watch license and filing deadlines, check supplier bills, prepare 1099s, and draft the return. Every change waits for your yes, in the app or by text.
 
 BetterOff connects to your accounts read-only. It cannot move your money.
 
